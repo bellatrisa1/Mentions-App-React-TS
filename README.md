@@ -3,7 +3,7 @@
 
 ---
 
-🔗 Demo: 
+🔗 Demo: https://mentions-app-react-ts.vercel.app/
 
 # 🚀 Функциональность:
 - 🔹 Появление списка пользователей при вводе **@**
