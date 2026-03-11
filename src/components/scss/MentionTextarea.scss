@@ -1,0 +1,86 @@
+.mention-wrapper {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+}
+
+.mention-title {
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+
+.mention-field {
+  position: relative;
+}
+
+.mention-textarea,
+.mention-mirror {
+  width: 100%;
+  min-height: 220px;
+  padding: 16px;
+  border: 1px solid #d9d9d9;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: inherit;
+  letter-spacing: normal;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.mention-textarea {
+  resize: vertical;
+  outline: none;
+
+  &:focus {
+    border-color: #6c63ff;
+  }
+}
+
+.mention-mirror {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.mention-dropdown {
+  position: absolute;
+  z-index: 10;
+  width: 260px;
+  max-height: 220px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #e7e7e7;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.mention-dropdown__item {
+  padding: 10px 14px;
+  cursor: pointer;
+
+  &:hover,
+  &.is-active {
+    background: #f5f5ff;
+  }
+}
+
+.mention-dropdown__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+}
+
+.mention-dropdown__username {
+  font-size: 13px;
+  color: #777;
+  margin-top: 2px;
+}
